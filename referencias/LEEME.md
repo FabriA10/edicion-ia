@@ -17,3 +17,11 @@ después de 85 s ("service-based business") es una alucinación de Whisper sobre
 efectos de lewisdang, que no tiene voz.
 
 Los videos son de sus autores: se usan para estudiar la edición, no para publicar.
+
+## Análisis escritos (para los reels de ZainSoft)
+
+- [analisis-se7en-studio.md](analisis-se7en-studio.md): promo de una agencia de webs contada solo con texto,
+  maquetas y ritmo.
+- [analisis-mirko-vigna-5-trucos.md](analisis-mirko-vigna-5-trucos.md): reel de lista con gancho que demuestra el
+  resultado, rótulos «TIP #N», interrupciones actuadas, antes y después, y CTA como último punto (Fabri,
+  2026-12-06).

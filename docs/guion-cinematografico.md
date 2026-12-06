@@ -23,6 +23,11 @@ Un reel de 45–60 s se piensa como una historia en tres actos, con **dos bucles
 
 **Cuándo flexibilizar:** si el tema no da para dos bucles, se usa uno solo. Si el reel dura 30–40 s, se fusionan promesa y acto 1. Los tiempos se mueven según la voz; lo que no se negocia es el orden **gancho → promesa → valor → tensión → valor → remate → CTA**.
 
+**Recursos de retención vistos en referencias** (detalle en `referencias/analisis-mirko-vigna-5-trucos.md`):
+el gancho muestra el resultado funcionando antes de explicarlo; en los reels de lista, un número grande y fijo
+(«1/3», «TIP #2»); una o dos interrupciones actuadas por Bit que se resuelven enseguida; antes y después con la
+misma toma; y el CTA como último punto de la lista.
+
 ## 2. Reglas de texto (voz)
 
 - **130–160 palabras** para 45–60 s (≈2,5–2,8 palabras/s). Se cuenta y se anota en `GUION.md`.
