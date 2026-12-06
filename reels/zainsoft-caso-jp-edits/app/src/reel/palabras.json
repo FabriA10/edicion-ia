@@ -1,0 +1,566 @@
+[
+  {
+    "text": "¿Cómo",
+    "startMs": 100,
+    "endMs": 330,
+    "frase": 0
+  },
+  {
+    "text": " se",
+    "startMs": 330,
+    "endMs": 570,
+    "frase": 0
+  },
+  {
+    "text": " hace",
+    "startMs": 570,
+    "endMs": 850,
+    "frase": 0
+  },
+  {
+    "text": " la",
+    "startMs": 850,
+    "endMs": 1020,
+    "frase": 0
+  },
+  {
+    "text": " web",
+    "startMs": 1020,
+    "endMs": 1080,
+    "frase": 0
+  },
+  {
+    "text": " de",
+    "startMs": 1080,
+    "endMs": 1370,
+    "frase": 0
+  },
+  {
+    "text": " alguien",
+    "startMs": 1370,
+    "endMs": 1820,
+    "frase": 0
+  },
+  {
+    "text": " que",
+    "startMs": 1820,
+    "endMs": 1950,
+    "frase": 0
+  },
+  {
+    "text": " edita",
+    "startMs": 1950,
+    "endMs": 2420,
+    "frase": 0
+  },
+  {
+    "text": " videos?",
+    "startMs": 2420,
+    "endMs": 2650,
+    "frase": 0
+  },
+  {
+    "text": " Como",
+    "startMs": 2920,
+    "endMs": 3120,
+    "frase": 1
+  },
+  {
+    "text": " si",
+    "startMs": 3120,
+    "endMs": 3260,
+    "frase": 1
+  },
+  {
+    "text": " fuera",
+    "startMs": 3260,
+    "endMs": 3560,
+    "frase": 1
+  },
+  {
+    "text": " un",
+    "startMs": 3560,
+    "endMs": 3750,
+    "frase": 1
+  },
+  {
+    "text": " video.",
+    "startMs": 3750,
+    "endMs": 3930,
+    "frase": 1
+  },
+  {
+    "text": " Esta",
+    "startMs": 4400,
+    "endMs": 4930,
+    "frase": 2
+  },
+  {
+    "text": " es",
+    "startMs": 4930,
+    "endMs": 5040,
+    "frase": 2
+  },
+  {
+    "text": " Jota",
+    "startMs": 5040,
+    "endMs": 5510,
+    "frase": 2
+  },
+  {
+    "text": " Pe",
+    "startMs": 5510,
+    "endMs": 5720,
+    "frase": 2
+  },
+  {
+    "text": " Édits.",
+    "startMs": 5720,
+    "endMs": 6240,
+    "frase": 2
+  },
+  {
+    "text": " La",
+    "startMs": 6490,
+    "endMs": 6650,
+    "frase": 3
+  },
+  {
+    "text": " web",
+    "startMs": 6650,
+    "endMs": 6810,
+    "frase": 3
+  },
+  {
+    "text": " que",
+    "startMs": 6810,
+    "endMs": 6880,
+    "frase": 3
+  },
+  {
+    "text": " hicimos",
+    "startMs": 6880,
+    "endMs": 7330,
+    "frase": 3
+  },
+  {
+    "text": " para",
+    "startMs": 7330,
+    "endMs": 7580,
+    "frase": 3
+  },
+  {
+    "text": " Juampi.",
+    "startMs": 7580,
+    "endMs": 7940,
+    "frase": 3
+  },
+  {
+    "text": " Mientras",
+    "startMs": 8260,
+    "endMs": 8560,
+    "frase": 4
+  },
+  {
+    "text": " bajás,",
+    "startMs": 8560,
+    "endMs": 8920,
+    "frase": 4
+  },
+  {
+    "text": " el",
+    "startMs": 8920,
+    "endMs": 9100,
+    "frase": 4
+  },
+  {
+    "text": " tiempo",
+    "startMs": 9100,
+    "endMs": 9340,
+    "frase": 4
+  },
+  {
+    "text": " corre",
+    "startMs": 9340,
+    "endMs": 9720,
+    "frase": 4
+  },
+  {
+    "text": " como",
+    "startMs": 9720,
+    "endMs": 10000,
+    "frase": 4
+  },
+  {
+    "text": " en",
+    "startMs": 10000,
+    "endMs": 10130,
+    "frase": 4
+  },
+  {
+    "text": " un",
+    "startMs": 10130,
+    "endMs": 10240,
+    "frase": 4
+  },
+  {
+    "text": " programa",
+    "startMs": 10240,
+    "endMs": 10800,
+    "frase": 4
+  },
+  {
+    "text": " de",
+    "startMs": 10800,
+    "endMs": 10830,
+    "frase": 4
+  },
+  {
+    "text": " edición.",
+    "startMs": 10830,
+    "endMs": 11500,
+    "frase": 4
+  },
+  {
+    "text": " Muestra",
+    "startMs": 11750,
+    "endMs": 12120,
+    "frase": 5
+  },
+  {
+    "text": " sus",
+    "startMs": 12120,
+    "endMs": 12380,
+    "frase": 5
+  },
+  {
+    "text": " resultados",
+    "startMs": 12380,
+    "endMs": 13130,
+    "frase": 5
+  },
+  {
+    "text": " reales,",
+    "startMs": 13130,
+    "endMs": 13480,
+    "frase": 5
+  },
+  {
+    "text": " sus",
+    "startMs": 13480,
+    "endMs": 13550,
+    "frase": 5
+  },
+  {
+    "text": " trabajos",
+    "startMs": 13550,
+    "endMs": 14180,
+    "frase": 5
+  },
+  {
+    "text": " por",
+    "startMs": 14180,
+    "endMs": 14300,
+    "frase": 5
+  },
+  {
+    "text": " nicho",
+    "startMs": 14300,
+    "endMs": 14800,
+    "frase": 5
+  },
+  {
+    "text": " y",
+    "startMs": 14800,
+    "endMs": 14920,
+    "frase": 5
+  },
+  {
+    "text": " sus",
+    "startMs": 14920,
+    "endMs": 15120,
+    "frase": 5
+  },
+  {
+    "text": " paquetes,",
+    "startMs": 15120,
+    "endMs": 15740,
+    "frase": 5
+  },
+  {
+    "text": " en",
+    "startMs": 15740,
+    "endMs": 15790,
+    "frase": 5
+  },
+  {
+    "text": " español",
+    "startMs": 15790,
+    "endMs": 16490,
+    "frase": 5
+  },
+  {
+    "text": " y",
+    "startMs": 16490,
+    "endMs": 16540,
+    "frase": 5
+  },
+  {
+    "text": " en",
+    "startMs": 16540,
+    "endMs": 16870,
+    "frase": 5
+  },
+  {
+    "text": " inglés.",
+    "startMs": 16870,
+    "endMs": 17170,
+    "frase": 5
+  },
+  {
+    "text": " Y",
+    "startMs": 17460,
+    "endMs": 17570,
+    "frase": 6
+  },
+  {
+    "text": " tiene",
+    "startMs": 17570,
+    "endMs": 17990,
+    "frase": 6
+  },
+  {
+    "text": " su",
+    "startMs": 17990,
+    "endMs": 18170,
+    "frase": 6
+  },
+  {
+    "text": " propio",
+    "startMs": 18170,
+    "endMs": 18350,
+    "frase": 6
+  },
+  {
+    "text": " panel:",
+    "startMs": 18350,
+    "endMs": 18730,
+    "frase": 6
+  },
+  {
+    "text": " Juampi",
+    "startMs": 19070,
+    "endMs": 19520,
+    "frase": 7
+  },
+  {
+    "text": " cambia",
+    "startMs": 19520,
+    "endMs": 19930,
+    "frase": 7
+  },
+  {
+    "text": " reels,",
+    "startMs": 19930,
+    "endMs": 20230,
+    "frase": 7
+  },
+  {
+    "text": " precios",
+    "startMs": 20230,
+    "endMs": 20660,
+    "frase": 7
+  },
+  {
+    "text": " y",
+    "startMs": 20660,
+    "endMs": 20940,
+    "frase": 7
+  },
+  {
+    "text": " cifras",
+    "startMs": 20940,
+    "endMs": 21320,
+    "frase": 7
+  },
+  {
+    "text": " sin",
+    "startMs": 21320,
+    "endMs": 21590,
+    "frase": 7
+  },
+  {
+    "text": " tocar",
+    "startMs": 21590,
+    "endMs": 22010,
+    "frase": 7
+  },
+  {
+    "text": " código.",
+    "startMs": 22010,
+    "endMs": 22780,
+    "frase": 7
+  },
+  {
+    "text": " Y",
+    "startMs": 23050,
+    "endMs": 23150,
+    "frase": 8
+  },
+  {
+    "text": " cuando",
+    "startMs": 23150,
+    "endMs": 23500,
+    "frase": 8
+  },
+  {
+    "text": " alguien",
+    "startMs": 23500,
+    "endMs": 23840,
+    "frase": 8
+  },
+  {
+    "text": " le",
+    "startMs": 23840,
+    "endMs": 23870,
+    "frase": 8
+  },
+  {
+    "text": " escribe,",
+    "startMs": 23870,
+    "endMs": 24250,
+    "frase": 8
+  },
+  {
+    "text": " le",
+    "startMs": 24250,
+    "endMs": 24460,
+    "frase": 8
+  },
+  {
+    "text": " llega",
+    "startMs": 24460,
+    "endMs": 24750,
+    "frase": 8
+  },
+  {
+    "text": " un",
+    "startMs": 24750,
+    "endMs": 24860,
+    "frase": 8
+  },
+  {
+    "text": " aviso",
+    "startMs": 24860,
+    "endMs": 25280,
+    "frase": 8
+  },
+  {
+    "text": " al",
+    "startMs": 25280,
+    "endMs": 25400,
+    "frase": 8
+  },
+  {
+    "text": " mail.",
+    "startMs": 25400,
+    "endMs": 25460,
+    "frase": 8
+  },
+  {
+    "text": " ¿Querés",
+    "startMs": 25840,
+    "endMs": 26070,
+    "frase": 9
+  },
+  {
+    "text": " una",
+    "startMs": 26070,
+    "endMs": 26510,
+    "frase": 9
+  },
+  {
+    "text": " web",
+    "startMs": 26510,
+    "endMs": 26540,
+    "frase": 9
+  },
+  {
+    "text": " con",
+    "startMs": 26540,
+    "endMs": 26810,
+    "frase": 9
+  },
+  {
+    "text": " la",
+    "startMs": 26810,
+    "endMs": 26870,
+    "frase": 9
+  },
+  {
+    "text": " cara",
+    "startMs": 26870,
+    "endMs": 27250,
+    "frase": 9
+  },
+  {
+    "text": " de",
+    "startMs": 27250,
+    "endMs": 27300,
+    "frase": 9
+  },
+  {
+    "text": " tu",
+    "startMs": 27300,
+    "endMs": 27530,
+    "frase": 9
+  },
+  {
+    "text": " marca?",
+    "startMs": 27530,
+    "endMs": 27780,
+    "frase": 9
+  },
+  {
+    "text": " En",
+    "startMs": 28130,
+    "endMs": 28320,
+    "frase": 10
+  },
+  {
+    "text": " ZainSoft",
+    "startMs": 28320,
+    "endMs": 28820,
+    "frase": 10
+  },
+  {
+    "text": " la",
+    "startMs": 28820,
+    "endMs": 29060,
+    "frase": 10
+  },
+  {
+    "text": " hacemos.",
+    "startMs": 29060,
+    "endMs": 29530,
+    "frase": 10
+  },
+  {
+    "text": " Escribinos",
+    "startMs": 29760,
+    "endMs": 30290,
+    "frase": 11
+  },
+  {
+    "text": " por",
+    "startMs": 30290,
+    "endMs": 30320,
+    "frase": 11
+  },
+  {
+    "text": " DM.",
+    "startMs": 30320,
+    "endMs": 30830,
+    "frase": 11
+  }
+]

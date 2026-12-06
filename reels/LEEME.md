@@ -22,6 +22,15 @@ Composición `app/src/reel/BinanceReel.tsx`, fondo crema con viñeta y luz que s
 - Música: «Grey Square Tension» (leberch, Pixabay) en `audio/musica/`, mezclada en la pasada de cierre con ffmpeg (no en Remotion): lowpass 1,4 kHz hasta 41 s y fundido a la versión completa en 40,9–42,4 s, pozo de −3 dB en 2,2 kHz, sidechain con `voz_master.wav`, cama a −32 LUFS. La voz queda 27–29 dB arriba en 300–3500 Hz. Comandos en el historial de esta sesión; si se cambia la voz hay que rehacer la cama.
 - Alineación: pausas entre frases ≥ 0,36 s y en comas 0,25-0,30 s → `MIN_SIL = 33` en `app/alinear-palabras.mjs`.
 
+## Reel «Una web que se mira como un video» (caso real JP Edits, 2026-12-04) — HECHO
+`zainsoft-caso-jp-edits/`: `out/final.mp4` (32,2 s, −14,6 LUFS, pico −3,8 dBFS, **con música**, viene de `out/v01.mp4`), `out/portada-9x16.png`, `BRIEF.md`, `GUION.md`, `STORYBOARD.md`, `CREDITOS.md`, `PUBLICACION.md`.
+Composición `app/src/reel/JpReel.tsx` (+ `JpPortada`), **fondo oscuro**, acento azul de JP Edits, Bit con luz detrás, logo con «Zain» blanco, subtítulos con volumen. `app/node_modules` es un enlace (junction) al del reel de Microsoft.
+- Cliente autorizado (usuario, 2026-12-03). Capturas públicas de `jp-edits.vercel.app` y `/en` con Playwright (celular 430 px, `reducedMotion`), **videos con personas desenfocados por CSS** al capturar. El scroll es real: 96 capturas (`app/public/jp/seq/`) que se pasan cuadro a cuadro, con el contador de la web corriendo. Panel recreado en código con datos de ejemplo (rotulado «EJEMPLO»).
+- Voz: «JP Edits» escrito «Jota Pe Édits» para ElevenLabs; en pantalla se muestra «JP Edits». Alineación con `MIN_SIL = 20` y «Édits. La web» como punto en `audio/texto-para-elevenlabs.txt`.
+- Música «Vlog Type» (Sub_Clair, Pixabay, sin Content ID según el usuario) desde 17,4 s: el golpe del tema (21,2 s) cae en «…un video»; cama −32 LUFS agachada; voz 26 dB arriba en 300-3500 Hz.
+- Al publicar: etiquetar a @juanpablo.editss.
+- Falta: que el usuario lo vea y escuche completo. No se pasó por `revisor-calidad-reel`.
+
 ## Reel noticia «Microsoft se cayó un día entero» (2026-11-23) — HECHO
 `zainsoft-caida-microsoft/`: `out/final.mp4` (34,8 s, −14,5 LUFS, pico −3,3 dBFS, **con música**), `out/portada-9x16.png`, `BRIEF.md` (datos y fuentes verificadas), `GUION.md`, `STORYBOARD.md`, `CREDITOS.md`, `PUBLICACION.md`.
 Composición `app/src/reel/CaidaReel.tsx`, **fondo oscuro**, Bit con luz detrás, logo con ícono original y «Zain» blanco, subtítulos con volumen. Tiempos atados a las palabras de la voz (33,6 s).
