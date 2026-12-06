@@ -1,5 +1,8 @@
 # Reels: estado y cómo retomar
 
+Qué ya está publicado en Instagram y cuántas vistas tiene cada uno: [PUBLICADOS.md](PUBLICADOS.md). Al 2026-12-06,
+todos los reels de esta carpeta están publicados (los «Falta: que el usuario lo vea» de abajo ya no aplican).
+
 ## Serie «ZainSoft: qué es un sistema» (3 reels, 35-45 s, voz masculina ElevenLabs, Bit, fondo claro crema)
 | # | Reel | Estado |
 |---|---|---|
