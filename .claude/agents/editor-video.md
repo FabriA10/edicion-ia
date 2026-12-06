@@ -14,7 +14,7 @@ Lee `reels/<slug>/BRIEF.md`, `STORYBOARD.md`, `docs/reels-sin-rostros.md` y los 
 - Con voz en off, **la voz va arriba**; sin música ni efectos salvo que el brief los pida, y muy bajos. Esto matiza `paquete-efectos-cada-3s.md`.
 - Estilo de subtítulos: el del brief; si no dice, `criterio/subtitulos.md`. El estilo del equipo (1-3 palabras, Hando, color en palabras clave, rebote) está en el doc.
 - Corrige los errores de Whisper en nombres propios y voseo con una lista por cliente (p. ej. «Beat» → Bit, «Sainsoft» → ZainSoft).
-- **Si whisper.cpp se cierra (CPU sin AVX, como esta PC)**: alinear el guion conocido con `reels/zainsoft-sistema-01-que-es/app/alinear-palabras.mjs` (ver `docs/aprendizajes-equipo.md` §11).
+- **Si whisper.cpp se cierra (CPU sin AVX, p. ej. Pentium/Celeron; ver «Entorno» en `CLAUDE.md`)**: alinear el guion conocido con `reels/zainsoft-sistema-01-que-es/app/alinear-palabras.mjs` (ver `docs/aprendizajes-equipo.md` §11).
 - Transcripción sin Python: `mi-video/transcribir.mjs` (whisper.cpp, `medium`, `es`). Corta la voz en silencios medidos, no por la transcripción.
 
 ## Qué haces

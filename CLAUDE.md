@@ -33,7 +33,7 @@ usuario lo pide (p. ej. "solo edita este video").
 
 ## Entorno
 - Remotion (Node) para componer; `ffmpeg`/`ffprobe` para medir y exportar. **Verificar con `ffmpeg -version` al empezar**: si falta, avisar (`winget install Gyan.FFmpeg`).
-- **Esta PC es un Pentium Gold G5420 (sin AVX)**: whisper.cpp se cierra al iniciar; no usarlo. Los subtítulos se alinean con `app/alinear-palabras.mjs` (guion conocido + silencios).
+- **whisper.cpp depende de la PC**: se cierra al iniciar en procesadores **sin AVX** (p. ej. el Pentium Gold G5420 de la PC de Jose). La PC de Fabri (Core i5-8400) tiene AVX/AVX2 y puede usarlo. **Comprobar al empezar** en PowerShell: `(Get-CimInstance Win32_Processor).Name`; si es un Pentium/Celeron, asumir que no hay AVX. Sin AVX, o si el guion ya se conoce, los subtítulos se alinean con `app/alinear-palabras.mjs` (guion conocido + silencios).
 - **Render siempre con `--gl=swangle`** y los visuales con `key={frame}` (si no, aparecen fantasmas y parpadeos). Ver `docs/aprendizajes-equipo.md` §12; flujo operativo completo en §13; estado y pendientes en `reels/LEEME.md`.
 - `*.mp4`, `out/`, `node_modules/` están en `.gitignore`.
 - No se ejecutan scripts del repo sin leerlos; los de `instalar/` modifican rutas y el entorno del usuario.
