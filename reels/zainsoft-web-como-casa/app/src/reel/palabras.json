@@ -1,0 +1,584 @@
+[
+  {
+    "text": "Dominio,",
+    "startMs": 50,
+    "endMs": 1290,
+    "frase": 0
+  },
+  {
+    "text": " hosting,",
+    "startMs": 1290,
+    "endMs": 1940,
+    "frase": 0
+  },
+  {
+    "text": " mail…",
+    "startMs": 1940,
+    "endMs": 2400,
+    "frase": 0
+  },
+  {
+    "text": " ¿te",
+    "startMs": 2840,
+    "endMs": 2930,
+    "frase": 1
+  },
+  {
+    "text": " suena",
+    "startMs": 2930,
+    "endMs": 3280,
+    "frase": 1
+  },
+  {
+    "text": " a",
+    "startMs": 3280,
+    "endMs": 3310,
+    "frase": 1
+  },
+  {
+    "text": " chino?",
+    "startMs": 3310,
+    "endMs": 3640,
+    "frase": 1
+  },
+  {
+    "text": " Pensalo",
+    "startMs": 4190,
+    "endMs": 4600,
+    "frase": 2
+  },
+  {
+    "text": " como",
+    "startMs": 4600,
+    "endMs": 4850,
+    "frase": 2
+  },
+  {
+    "text": " una",
+    "startMs": 4850,
+    "endMs": 5070,
+    "frase": 2
+  },
+  {
+    "text": " casa.",
+    "startMs": 5070,
+    "endMs": 5380,
+    "frase": 2
+  },
+  {
+    "text": " El",
+    "startMs": 5910,
+    "endMs": 6040,
+    "frase": 3
+  },
+  {
+    "text": " dominio",
+    "startMs": 6040,
+    "endMs": 6570,
+    "frase": 3
+  },
+  {
+    "text": " es",
+    "startMs": 6570,
+    "endMs": 6720,
+    "frase": 3
+  },
+  {
+    "text": " la",
+    "startMs": 6720,
+    "endMs": 6890,
+    "frase": 3
+  },
+  {
+    "text": " dirección:",
+    "startMs": 6890,
+    "endMs": 7510,
+    "frase": 3
+  },
+  {
+    "text": " lo",
+    "startMs": 7840,
+    "endMs": 7960,
+    "frase": 4
+  },
+  {
+    "text": " que",
+    "startMs": 7960,
+    "endMs": 8160,
+    "frase": 4
+  },
+  {
+    "text": " la",
+    "startMs": 8160,
+    "endMs": 8190,
+    "frase": 4
+  },
+  {
+    "text": " gente",
+    "startMs": 8190,
+    "endMs": 8520,
+    "frase": 4
+  },
+  {
+    "text": " escribe",
+    "startMs": 8520,
+    "endMs": 8900,
+    "frase": 4
+  },
+  {
+    "text": " para",
+    "startMs": 8900,
+    "endMs": 9120,
+    "frase": 4
+  },
+  {
+    "text": " llegar",
+    "startMs": 9120,
+    "endMs": 9340,
+    "frase": 4
+  },
+  {
+    "text": " a",
+    "startMs": 9340,
+    "endMs": 9540,
+    "frase": 4
+  },
+  {
+    "text": " vos.",
+    "startMs": 9540,
+    "endMs": 9590,
+    "frase": 4
+  },
+  {
+    "text": " El",
+    "startMs": 10250,
+    "endMs": 10400,
+    "frase": 5
+  },
+  {
+    "text": " hosting",
+    "startMs": 10400,
+    "endMs": 10890,
+    "frase": 5
+  },
+  {
+    "text": " es",
+    "startMs": 10890,
+    "endMs": 10940,
+    "frase": 5
+  },
+  {
+    "text": " el",
+    "startMs": 10940,
+    "endMs": 11260,
+    "frase": 5
+  },
+  {
+    "text": " terreno:",
+    "startMs": 11260,
+    "endMs": 11760,
+    "frase": 5
+  },
+  {
+    "text": " donde",
+    "startMs": 12130,
+    "endMs": 12380,
+    "frase": 6
+  },
+  {
+    "text": " tu",
+    "startMs": 12380,
+    "endMs": 12640,
+    "frase": 6
+  },
+  {
+    "text": " web",
+    "startMs": 12640,
+    "endMs": 12780,
+    "frase": 6
+  },
+  {
+    "text": " está",
+    "startMs": 12780,
+    "endMs": 12990,
+    "frase": 6
+  },
+  {
+    "text": " parada",
+    "startMs": 12990,
+    "endMs": 13460,
+    "frase": 6
+  },
+  {
+    "text": " y",
+    "startMs": 13460,
+    "endMs": 13630,
+    "frase": 6
+  },
+  {
+    "text": " prendida",
+    "startMs": 13630,
+    "endMs": 14220,
+    "frase": 6
+  },
+  {
+    "text": " todo",
+    "startMs": 14220,
+    "endMs": 14390,
+    "frase": 6
+  },
+  {
+    "text": " el",
+    "startMs": 14390,
+    "endMs": 14670,
+    "frase": 6
+  },
+  {
+    "text": " día.",
+    "startMs": 14670,
+    "endMs": 14930,
+    "frase": 6
+  },
+  {
+    "text": " La",
+    "startMs": 15520,
+    "endMs": 15670,
+    "frase": 7
+  },
+  {
+    "text": " web",
+    "startMs": 15670,
+    "endMs": 16000,
+    "frase": 7
+  },
+  {
+    "text": " es",
+    "startMs": 16000,
+    "endMs": 16060,
+    "frase": 7
+  },
+  {
+    "text": " la",
+    "startMs": 16060,
+    "endMs": 16380,
+    "frase": 7
+  },
+  {
+    "text": " casa:",
+    "startMs": 16380,
+    "endMs": 16740,
+    "frase": 7
+  },
+  {
+    "text": " lo",
+    "startMs": 17110,
+    "endMs": 17320,
+    "frase": 8
+  },
+  {
+    "text": " que",
+    "startMs": 17320,
+    "endMs": 17460,
+    "frase": 8
+  },
+  {
+    "text": " tus",
+    "startMs": 17460,
+    "endMs": 17770,
+    "frase": 8
+  },
+  {
+    "text": " clientes",
+    "startMs": 17770,
+    "endMs": 18020,
+    "frase": 8
+  },
+  {
+    "text": " ven",
+    "startMs": 18020,
+    "endMs": 18320,
+    "frase": 8
+  },
+  {
+    "text": " y",
+    "startMs": 18320,
+    "endMs": 18490,
+    "frase": 8
+  },
+  {
+    "text": " recorren.",
+    "startMs": 18490,
+    "endMs": 19070,
+    "frase": 8
+  },
+  {
+    "text": " Y",
+    "startMs": 19520,
+    "endMs": 19660,
+    "frase": 9
+  },
+  {
+    "text": " el",
+    "startMs": 19660,
+    "endMs": 19930,
+    "frase": 9
+  },
+  {
+    "text": " mail",
+    "startMs": 19930,
+    "endMs": 20010,
+    "frase": 9
+  },
+  {
+    "text": " con",
+    "startMs": 20010,
+    "endMs": 20180,
+    "frase": 9
+  },
+  {
+    "text": " tu",
+    "startMs": 20180,
+    "endMs": 20380,
+    "frase": 9
+  },
+  {
+    "text": " dominio",
+    "startMs": 20380,
+    "endMs": 20820,
+    "frase": 9
+  },
+  {
+    "text": " es",
+    "startMs": 20820,
+    "endMs": 20980,
+    "frase": 9
+  },
+  {
+    "text": " el",
+    "startMs": 20980,
+    "endMs": 21270,
+    "frase": 9
+  },
+  {
+    "text": " buzón:",
+    "startMs": 21270,
+    "endMs": 21560,
+    "frase": 9
+  },
+  {
+    "text": " te",
+    "startMs": 21980,
+    "endMs": 22120,
+    "frase": 10
+  },
+  {
+    "text": " escriben",
+    "startMs": 22120,
+    "endMs": 22570,
+    "frase": 10
+  },
+  {
+    "text": " a",
+    "startMs": 22570,
+    "endMs": 22880,
+    "frase": 10
+  },
+  {
+    "text": " tu",
+    "startMs": 22880,
+    "endMs": 23040,
+    "frase": 10
+  },
+  {
+    "text": " nombre,",
+    "startMs": 23040,
+    "endMs": 23250,
+    "frase": 10
+  },
+  {
+    "text": " no",
+    "startMs": 23250,
+    "endMs": 23400,
+    "frase": 10
+  },
+  {
+    "text": " a",
+    "startMs": 23400,
+    "endMs": 23640,
+    "frase": 10
+  },
+  {
+    "text": " un",
+    "startMs": 23640,
+    "endMs": 23830,
+    "frase": 10
+  },
+  {
+    "text": " Gmail",
+    "startMs": 23830,
+    "endMs": 23890,
+    "frase": 10
+  },
+  {
+    "text": " cualquiera.",
+    "startMs": 23890,
+    "endMs": 24620,
+    "frase": 10
+  },
+  {
+    "text": " Sin",
+    "startMs": 25180,
+    "endMs": 25420,
+    "frase": 11
+  },
+  {
+    "text": " dirección",
+    "startMs": 25420,
+    "endMs": 26130,
+    "frase": 11
+  },
+  {
+    "text": " no",
+    "startMs": 26130,
+    "endMs": 26180,
+    "frase": 11
+  },
+  {
+    "text": " te",
+    "startMs": 26180,
+    "endMs": 26360,
+    "frase": 11
+  },
+  {
+    "text": " encuentran,",
+    "startMs": 26360,
+    "endMs": 26960,
+    "frase": 11
+  },
+  {
+    "text": " y",
+    "startMs": 26960,
+    "endMs": 27090,
+    "frase": 11
+  },
+  {
+    "text": " sin",
+    "startMs": 27090,
+    "endMs": 27280,
+    "frase": 11
+  },
+  {
+    "text": " terreno",
+    "startMs": 27280,
+    "endMs": 27800,
+    "frase": 11
+  },
+  {
+    "text": " no",
+    "startMs": 27800,
+    "endMs": 27950,
+    "frase": 11
+  },
+  {
+    "text": " hay",
+    "startMs": 27950,
+    "endMs": 28200,
+    "frase": 11
+  },
+  {
+    "text": " casa.",
+    "startMs": 28200,
+    "endMs": 28530,
+    "frase": 11
+  },
+  {
+    "text": " Nosotros",
+    "startMs": 29060,
+    "endMs": 29630,
+    "frase": 12
+  },
+  {
+    "text": " nos",
+    "startMs": 29630,
+    "endMs": 29660,
+    "frase": 12
+  },
+  {
+    "text": " encargamos",
+    "startMs": 29660,
+    "endMs": 30380,
+    "frase": 12
+  },
+  {
+    "text": " de",
+    "startMs": 30380,
+    "endMs": 30570,
+    "frase": 12
+  },
+  {
+    "text": " todo.",
+    "startMs": 30570,
+    "endMs": 30910,
+    "frase": 12
+  },
+  {
+    "text": " Guardalo",
+    "startMs": 31340,
+    "endMs": 31740,
+    "frase": 13
+  },
+  {
+    "text": " para",
+    "startMs": 31740,
+    "endMs": 31930,
+    "frase": 13
+  },
+  {
+    "text": " cuando",
+    "startMs": 31930,
+    "endMs": 32230,
+    "frase": 13
+  },
+  {
+    "text": " armes",
+    "startMs": 32230,
+    "endMs": 32450,
+    "frase": 13
+  },
+  {
+    "text": " tu",
+    "startMs": 32450,
+    "endMs": 32720,
+    "frase": 13
+  },
+  {
+    "text": " web,",
+    "startMs": 32720,
+    "endMs": 32820,
+    "frase": 13
+  },
+  {
+    "text": " y",
+    "startMs": 32820,
+    "endMs": 32980,
+    "frase": 13
+  },
+  {
+    "text": " escribinos",
+    "startMs": 32980,
+    "endMs": 33380,
+    "frase": 13
+  },
+  {
+    "text": " por",
+    "startMs": 33380,
+    "endMs": 33580,
+    "frase": 13
+  },
+  {
+    "text": " DM.",
+    "startMs": 33580,
+    "endMs": 34090,
+    "frase": 13
+  }
+]

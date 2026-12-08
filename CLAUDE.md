@@ -42,6 +42,7 @@ usuario lo pide (p. ej. "solo edita este video").
 - `docs/estilo-visual-reels.md` : paletas de fondo (claro crema aprobado / oscuro), tokens y regla de preguntar el fondo.
 - `docs/aprendizajes-equipo.md` : lo que el equipo aprendió haciendo el reel de Bit/Pierina (leer antes de producir). Se actualiza con cada `git pull`.
 - `reels/_plantilla/BRIEF.md` : plantilla del brief.
+- `docs/earshot.md` : efectos de sonido generados por código y revisión del audio (cortes sin sonido) con earshot; solo en la PC de Fabri.
 - `reels/PUBLICADOS.md` : qué reels ya están en Instagram (@zainsoft_), con sus vistas. Actualizarlo al publicar uno.
 - `docs/guion-cinematografico.md` : estructura de alta retención (gancho, promesa, actos, bucles abiertos, CTA) y cómo lograr un look de película.
 - `docs/reels-sin-rostros.md` : formato de Instagram, zona segura, técnicas sin rostros, licencias.

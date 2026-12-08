@@ -8,6 +8,9 @@ Para los verticales los subtítulos van así, y ya está validado:
 - **4 palabras por subtítulo como máximo.**
 - **Todos en minúscula**, sin excepción: ni la primera letra del cue va en mayúscula.
 - **Sin puntos.** Las comas pueden quedar.
+- **Las preguntas llevan sus signos, los dos: `¿` al empezar y `?` al cerrar** (2026-12-08, pedido de Fabri). Sin
+  ellos, mucha gente que mira sin sonido lee una afirmación ("te suena a chino") donde hay una pregunta. Si la
+  pregunta queda partida en dos cues, el `¿` va en el primero y el `?` en el último.
 - **Cuerpo grande**: aprovechar que son pocas palabras.
 - **A la altura del pecho** del encuadre (~73 % del alto), no abajo de todo.
 - La sombra y el color Claro ya están aprobados: no tocarlos.
