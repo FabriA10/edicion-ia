@@ -35,9 +35,19 @@ cuenta. «Seg. +» = seguidores que ganó ese reel.
 | 15 | ¿Pensás que solo hacemos páginas web? Casi. | 2.237 | — | 1.406 | 53% | 4 | 12 | 6 | `zainsoft-sistema-01-que-es/` |
 | 16 | Caso real Pierina Glow (23:59) | 1.551 | — | 932 | 44% | 1 | 8 | 5 | — no está en el repo |
 
+## Publicados después del relevamiento (revisado el 2026-12-18, sin sesión iniciada)
+
+Ahora son **18 reels** en la grilla (171 seguidores). Sin sesión solo se ven las vistas de Instagram y los «me gusta»;
+las estadísticas completas (espectadores, guardados, compartidos, Facebook) se completan con la sesión iniciada.
+
+| Reel | Publicado | Vistas IG (sin sesión) | Me gusta | Link | Carpeta en este repo |
+|---|---|---|---|---|---|
+| 3 señales de que un mail es falso | 2026-12-18 | — (recién subido) | 0 | instagram.com/zainsoft_/reel/DhGzY9ISvnF/ | `zainsoft-mail-falso/` |
+| Dominio, hosting y web, explicados con una casa | 2026-12-08 | 723 | 9 | instagram.com/zainsoft_/reel/Dgsx0PcyXOa/ | `zainsoft-web-como-casa/` |
+
 ## Qué se ve
 
-- **Pendientes de subir:** ninguno. Los 10 reels de este repo están publicados.
+- **Pendientes de subir:** ninguno (revisado el 2026-12-18). Los 12 reels de este repo están publicados.
 - **6 reels publicados no están en este repo** (3, 7, 8, 12, 13 y 16): probablemente se hicieron en la PC de Jose
   o en otra carpeta. Si aparecen, sumarlos a `reels/` para tener todo junto.
 - **En Instagram, el que más funcionó es «5 etapas»**, lejos: 3.135 personas, 88% no seguidores, 62 guardados y
